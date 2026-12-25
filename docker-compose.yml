@@ -1,0 +1,24 @@
+# docker compose up --build        → API on :8000 backed by PostgreSQL
+# (no Docker? use ./backend/run.sh – SQLite, same API)
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: brakebol
+      POSTGRES_USER: brakebol
+      POSTGRES_PASSWORD: brakebol-local-only
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U brakebol -d brakebol"]
+      interval: 5s
+      retries: 10
+  api:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    environment:
+      DATABASE_URL: postgresql+psycopg://brakebol:brakebol-local-only@db:5432/brakebol
+      BRAKEBOL_SEED_DEMO: "0"
+    ports: ["8000:8000"]
+    depends_on:
+      db: { condition: service_healthy }
+volumes:
+  pgdata: {}

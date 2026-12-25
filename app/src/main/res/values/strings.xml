@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BrakeBol</string>
+    <string name="tagline">Hindi road-safety alerts for two-wheeler riders</string>
+    <string name="channel_ride">Ride in progress</string>
+</resources>

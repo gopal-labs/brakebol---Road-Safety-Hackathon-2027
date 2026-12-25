@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="splash_bg">#FFF8F1E4</color>
+    <color name="icon_bg">#FF0B4F5C</color>
+    <color name="brand_teal">#FF0B5563</color>
+    <color name="brand_saffron">#FFF59E0B</color>
+</resources>

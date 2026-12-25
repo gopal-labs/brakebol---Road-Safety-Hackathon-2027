@@ -1,0 +1,151 @@
+{
+ "note": "FALLBACK DEMO DATA (SIMULATED rides only). Used by the in-app demo only when the phone has no GPS fix or no OpenStreetMap data could be loaded, and by the backend only with --seed-demo. Positions were placed by the team along a real OpenStreetMap road route (Ajmer, Rajasthan) purely to demonstrate the app. They are NOT surveyed hazards, NOT official records and carry no accuracy claim.",
+ "area": "Fallback demo area: Ajmer, Rajasthan, India",
+ "created": "2026-12-23",
+ "hazards": [
+  {
+   "id": "ajm-demo-01",
+   "name": "Station Road speed breaker (sample)",
+   "lat": 26.464026,
+   "lon": 74.632281,
+   "heading_deg": null,
+   "type": "speed_breaker",
+   "safe_speed_kmh": 15,
+   "source": "sample_demo",
+   "known_dangerous": false,
+   "route_m": 650
+  },
+  {
+   "id": "ajm-demo-02",
+   "name": "Crossing near Ana Sagar (sample)",
+   "lat": 26.468696,
+   "lon": 74.630872,
+   "heading_deg": null,
+   "type": "crossing",
+   "safe_speed_kmh": 25,
+   "source": "sample_demo",
+   "known_dangerous": false,
+   "route_m": 1250
+  },
+  {
+   "id": "ajm-demo-03",
+   "name": "Bend near Ana Sagar Circular Road (sample)",
+   "lat": 26.465365,
+   "lon": 74.619258,
+   "heading_deg": null,
+   "type": "sharp_curve",
+   "safe_speed_kmh": 25,
+   "source": "sample_demo",
+   "known_dangerous": false,
+   "route_m": 2650
+  },
+  {
+   "id": "ajm-demo-04",
+   "name": "Potholes, one side (sample)",
+   "lat": 26.474377,
+   "lon": 74.612699,
+   "heading_deg": 336.3,
+   "type": "pothole",
+   "safe_speed_kmh": 20,
+   "source": "sample_demo",
+   "known_dangerous": false,
+   "route_m": 3900
+  },
+  {
+   "id": "ajm-demo-05",
+   "name": "Market crossing (sample)",
+   "lat": 26.483449,
+   "lon": 74.608298,
+   "heading_deg": null,
+   "type": "crossing",
+   "safe_speed_kmh": 25,
+   "source": "sample_demo",
+   "known_dangerous": false,
+   "route_m": 5000
+  },
+  {
+   "id": "ajm-demo-06",
+   "name": "Broken stretch (sample)",
+   "lat": 26.493462,
+   "lon": 74.60437,
+   "heading_deg": null,
+   "type": "broken_road",
+   "safe_speed_kmh": 25,
+   "source": "sample_demo",
+   "known_dangerous": false,
+   "route_m": 6450
+  },
+  {
+   "id": "ajm-demo-07",
+   "name": "Pushkar Road ghati bend 1 (sample)",
+   "lat": 26.498902,
+   "lon": 74.601308,
+   "heading_deg": null,
+   "type": "sharp_curve",
+   "safe_speed_kmh": 25,
+   "source": "sample_demo",
+   "known_dangerous": true,
+   "route_m": 7500
+  },
+  {
+   "id": "ajm-demo-08",
+   "name": "Pushkar Road ghati bend 2 (sample)",
+   "lat": 26.502357,
+   "lon": 74.595686,
+   "heading_deg": null,
+   "type": "sharp_curve",
+   "safe_speed_kmh": 25,
+   "source": "sample_demo",
+   "known_dangerous": true,
+   "route_m": 8550
+  },
+  {
+   "id": "ajm-demo-09",
+   "name": "Pushkar Road ghati hairpin (sample)",
+   "lat": 26.498995,
+   "lon": 74.587915,
+   "heading_deg": null,
+   "type": "sharp_curve",
+   "safe_speed_kmh": 20,
+   "source": "sample_demo",
+   "known_dangerous": true,
+   "route_m": 9500
+  },
+  {
+   "id": "ajm-demo-10",
+   "name": "Unlit ghati stretch (sample)",
+   "lat": 26.494231,
+   "lon": 74.58264,
+   "heading_deg": null,
+   "type": "poor_lighting",
+   "safe_speed_kmh": 30,
+   "source": "sample_demo",
+   "known_dangerous": false,
+   "route_m": 10250
+  },
+  {
+   "id": "ajm-demo-11",
+   "name": "Speed breaker near Badliya chauraha (sample)",
+   "lat": 26.4096,
+   "lon": 74.663,
+   "heading_deg": null,
+   "type": "speed_breaker",
+   "safe_speed_kmh": 15,
+   "source": "sample_demo",
+   "known_dangerous": false,
+   "route_m": null
+  },
+  {
+   "id": "ajm-demo-12",
+   "name": "Crossing near Kutchery Road (sample)",
+   "lat": 26.4617,
+   "lon": 74.6396,
+   "heading_deg": null,
+   "type": "crossing",
+   "safe_speed_kmh": 25,
+   "source": "sample_demo",
+   "known_dangerous": false,
+   "route_m": null
+  }
+ ]
+}
